@@ -1,0 +1,17 @@
+###
+
+GET http://localhost:3000/chamado
+
+
+###
+post http://localhost:3000/chamado
+Content-Type: application/json
+
+{
+    "nome_responsavel": "Fylipe",
+    "email": "fylipedm@gmail.com",
+    "senha": "1234",
+    "titulo": "test",
+    "descricao": "test"
+    
+}
